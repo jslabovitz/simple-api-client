@@ -1,13 +1,13 @@
 Gem::Specification.new do |s|
-  s.name          = 'simple-api-client'
-  s.version       = '0.1'
+  s.name          = 'simple-rest-api-client'
+  s.version       = '0.2'
   s.summary       = 'Simple HTTP API client'
   s.author        = 'John Labovitz'
   s.email         = 'johnl@johnlabovitz.com'
   s.description   = %q{
     Simple HTTP API client.
   }
-  s.homepage      = 'http://github.com/jslabovitz/simple-api-client'
+  s.homepage      = 'http://github.com/jslabovitz/simple-rest-api-client'
   s.license       = 'MIT'
   s.files         = `git ls-files`.split("\n")
   s.test_files    = `git ls-files -- {test,spec,features}/*`.split("\n")

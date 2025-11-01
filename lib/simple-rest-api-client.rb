@@ -6,7 +6,7 @@ require 'json'
 
 module Simple
 
-  class APIClient
+  class RestAPIClient
 
     class Error < StandardError; end
 
